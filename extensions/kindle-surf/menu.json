@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "name": "Open Web & YouTube",
+      "priority": 1,
+      "action": "sh",
+      "command": "./kindle-surf.sh home"
+    },
+    {
+      "name": "Search YouTube",
+      "priority": 2,
+      "action": "sh",
+      "command": "./kindle-surf.sh search"
+    },
+    {
+      "name": "Open Wikipedia",
+      "priority": 3,
+      "action": "sh",
+      "command": "./kindle-surf.sh wikipedia"
+    }
+  ]
+}
+
